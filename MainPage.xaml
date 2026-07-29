@@ -1,0 +1,44 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="OperacionAyB_Bran.MainPage"
+             Title="Operación A y B">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="25" Spacing="12">
+
+            <Image Source="operacion.png"
+                   HeightRequest="180"
+                   Aspect="AspectFit" />
+
+            <Label Text="Calcular (A + B)² / 2"
+                   FontSize="24"
+                   FontAttributes="Bold"
+                   HorizontalOptions="Center" />
+
+            <Label Text="Ingrese el valor de A:" />
+
+            <Entry x:Name="numeroA"
+                   Placeholder="Número A"
+                   Keyboard="Numeric" />
+
+            <Label Text="Ingrese el valor de B:" />
+
+            <Entry x:Name="numeroB"
+                   Placeholder="Número B"
+                   Keyboard="Numeric" />
+
+            <Button Text="Calcular"
+                    Clicked="Calcular_Clicked"
+                    BackgroundColor="DarkOrange"
+                    TextColor="White" />
+
+            <Label x:Name="resultado"
+                   FontSize="20"
+                   TextColor="DarkRed"
+                   HorizontalOptions="Center" />
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
